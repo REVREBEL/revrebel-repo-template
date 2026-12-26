@@ -1,4 +1,4 @@
-<p align="left">
+/Users/garystringham/.linear-agent-bridge/agent-bridge.mjs/Users/garystringham/.linear-agent-bridge/agent-bridge.mjs<p align="left">
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
